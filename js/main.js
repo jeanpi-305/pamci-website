@@ -28,7 +28,7 @@ const COLLABORATORS = [
   { es: "La Biblioteca Virtual de Corn Island", en: "The Corn Islands Virtual Library", url: "https://www.cornislandslibrary.org/", logo: "images/partners/virtual-library.png" },
   { es: "El Museo Virtual de Corn Island", en: "The Corn Islands Virtual Museum", url: "https://www.cornislandsmuseum.org/", logo: "images/partners/virtual-museum.png" },
   { es: "Alcaldía Municipal de Corn Island", en: "Alcaldía Municipal de Corn Island", url: "http://www.cornisland.gob.ni/", logo: "images/partners/alcaldia.png" },
-  { es: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", en: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", logo: "images/partners/casa-de-cultura.png" },
+  { es: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", en: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", url: "https://www.facebook.com/profile.php?id=61571041882635", logo: "images/partners/casa-de-cultura.png" },
   { es: "Little Corn Island Community Center", en: "Little Corn Island Community Center", logo: "images/islands/little-corn.png" },
   { es: "Museo Histórico Cultural de la Costa Caribe del CIDCCA-BICU", en: "Museo Histórico Cultural de la Costa Caribe del CIDCCA-BICU", url: "https://www.facebook.com/MuseoBICU/", logo: "images/partners/museo-bicu.png" },
   { es: "Centro de Investigación y Documentación de la Costa Caribe-Atlántica de Bluefields Indian and Caribbean University (CIDCCA-BICU)", en: "Centro de Investigación y Documentación de la Costa Caribe-Atlántica de Bluefields Indian and Caribbean University (CIDCCA-BICU)", logo: "images/partners/cidcca.png" },
