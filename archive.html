@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-es="Mapa — PAMCI" data-en="Map — PAMCI">Mapa — PAMCI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Leaflet: free, open-source interactive map library -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+  <div class="page-banner"><div class="wrap">
+    <h1><span data-lang="es">Mapa</span><span data-lang="en">Map</span></h1>
+    <p data-lang="es">Un mapa interactivo de las Corn Islands.</p>
+    <p data-lang="en">An interactive map of the Corn Islands.</p>
+  </div></div>
+
+  <section>
+    <div class="wrap">
+      <h2><span data-lang="es">Las Corn Islands</span><span data-lang="en">The Corn Islands</span></h2>
+      <p class="muted" data-lang="es">Acerque y desplace el mapa para explorar. Los marcadores indican zonas generales.</p>
+      <p class="muted" data-lang="en">Zoom and pan to explore. Markers show general areas only.</p>
+      <div id="map"></div>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // Map centred between Great Corn Island and Little Corn Island.
+    const map = L.map("map", { scrollWheelZoom: false }).setView([12.23, -83.01], 11);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    // Add or edit markers here: [latitude, longitude], "popup text" (both languages)
+    const places = [
+      [[12.165, -83.045], "<b>Great Corn Island</b>"],
+      [[12.295, -82.980], "<b>Little Corn Island</b>"],
+    ];
+    places.forEach(([ll, text]) => L.marker(ll).addTo(map).bindPopup(text));
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
