@@ -27,12 +27,13 @@ const SOCIAL = {
 const COLLABORATORS = [
   { es: "La Biblioteca Virtual de Corn Island", en: "The Corn Islands Virtual Library", url: "https://www.cornislandslibrary.org/", logo: "images/partners/virtual-library.png" },
   { es: "El Museo Virtual de Corn Island", en: "The Corn Islands Virtual Museum", url: "https://www.cornislandsmuseum.org/", logo: "images/partners/virtual-museum.png" },
-  { es: "Alcaldía Municipal de Corn Island", en: "Alcaldía Municipal de Corn Island", url: "http://www.cornisland.gob.ni/", logo: "images/partners/alcaldia.png" },
-  { es: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", en: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", url: "https://www.facebook.com/profile.php?id=61571041882635", logo: "images/partners/casa-de-cultura.png" },
-  { es: "Little Corn Island Community Center", en: "Little Corn Island Community Center", logo: "images/islands/little-corn.png" },
-  { es: "Museo Histórico Cultural de la Costa Caribe del CIDCCA-BICU", en: "Museo Histórico Cultural de la Costa Caribe del CIDCCA-BICU", url: "https://www.facebook.com/MuseoBICU/", logo: "images/partners/museo-bicu.png" },
-  { es: "Centro de Investigación y Documentación de la Costa Caribe-Atlántica de Bluefields Indian and Caribbean University (CIDCCA-BICU)", en: "Centro de Investigación y Documentación de la Costa Caribe-Atlántica de Bluefields Indian and Caribbean University (CIDCCA-BICU)", logo: "images/partners/cidcca.png" },
-  { es: "Department of Anthropology, Vanderbilt University", en: "Department of Anthropology, Vanderbilt University", url: "https://as.vanderbilt.edu/anthropology/", logo: "images/funders/vanderbilt-anthropology.png" },
+  { es: "Alcaldía Municipal de Corn Island", en: "Alcaldía Municipal de Corn Island", url: "http://www.cornisland.gob.ni/", gloss: { en: "(Municipal Government of Corn Island)" }, logo: "images/partners/alcaldia.png" },
+  { es: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", en: "Casa de Cultura y Creatividad “Charles Hodgson Downs” de Corn Island", url: "https://www.facebook.com/profile.php?id=61571041882635", gloss: { en: "(“Charles Hodgson Downs” House of Culture and Creativity of Corn Island)" }, logo: "images/partners/casa-de-cultura.png" },
+  { es: "Little Corn Island Community Center", en: "Little Corn Island Community Center", gloss: { es: "(Centro Comunitario de Little Corn Island)" }, logo: "images/islands/little-corn.png" },
+  { es: "Centro de Investigación y Documentación de la Costa Caribe-Atlántica de Bluefields Indian and Caribbean University (CIDCCA-BICU)", en: "Centro de Investigación y Documentación de la Costa Caribe-Atlántica de Bluefields Indian and Caribbean University (CIDCCA-BICU)", gloss: { en: "(Center for Research and Documentation of the Caribbean-Atlantic Coast of Bluefields Indian and Caribbean University)" }, logo: "images/partners/cidcca.png" },
+  { es: "Museo Histórico Cultural de la Costa Caribe del CIDCCA-BICU", en: "Museo Histórico Cultural de la Costa Caribe del CIDCCA-BICU", url: "https://www.facebook.com/MuseoBICU/", gloss: { en: "(Historical and Cultural Museum of the Caribbean Coast of CIDCCA-BICU)" }, logo: "images/partners/museo-bicu.png" },
+  { es: "Center for Latin American, Caribbean, and Latinx Studies (CLACX), Vanderbilt University", en: "Center for Latin American, Caribbean, and Latinx Studies (CLACX), Vanderbilt University", url: "https://as.vanderbilt.edu/clacx/", gloss: { es: "(Centro de Estudios Latinoamericanos, Caribeños y Latinx)" }, logo: "images/funders/clacx.png" },
+  { es: "Department of Anthropology, Vanderbilt University", en: "Department of Anthropology, Vanderbilt University", url: "https://as.vanderbilt.edu/anthropology/", gloss: { es: "(Departamento de Antropología)" }, logo: "images/funders/vanderbilt-anthropology.png" },
 ];
 
 // Funding sources. Shown on the home page and at the bottom of every page.
@@ -48,8 +49,9 @@ const FUNDERS = [
 ];
 
 // Turns a list (COLLABORATORS or FUNDERS) into logo + name items.
-const logoList = list => list.map(c => {
-  const inner = `${c.logo ? `<img src="${c.logo}" alt="">` : `<span class="logo-blank" aria-hidden="true"></span>`}<span>${both(c.es, c.en)}</span>`;
+const logoList = (list, glosses = false) => list.map(c => {
+  const gloss = glosses && c.gloss ? `<span class="gloss">${both(c.gloss.es || "", c.gloss.en || "")}</span>` : "";
+  const inner = `${c.logo ? `<img src="${c.logo}" alt="">` : `<span class="logo-blank" aria-hidden="true"></span>`}<span>${both(c.es, c.en)}${gloss}</span>`;
   return `<li>${c.url ? `<a href="${c.url}" target="_blank" rel="noopener">${inner}</a>` : inner}</li>`;
 }).join("");
 
@@ -71,7 +73,8 @@ const initialLang = localStorage.getItem("pamci-lang")
   || ((navigator.language || "es").toLowerCase().startsWith("es") ? "es" : "en");
 
 (function buildHeaderFooter() {
-  const here = location.pathname.split("/").pop() || "index.html";
+  const page = location.pathname.split("/").pop() || "index.html";
+  const here = page.startsWith("team-") ? "team.html" : page;
 
   const header = document.createElement("header");
   header.className = "site-header";
@@ -128,7 +131,7 @@ const initialLang = localStorage.getItem("pamci-lang")
 
   // Big logo grid on the home page: <ul class="logo-grid" data-list="funders"> or data-list="collaborators"
   document.querySelectorAll(".logo-grid[data-list]").forEach(ul => {
-    ul.innerHTML = logoList(ul.dataset.list === "funders" ? FUNDERS : COLLABORATORS);
+    ul.innerHTML = logoList(ul.dataset.list === "funders" ? FUNDERS : COLLABORATORS, "gloss" in ul.dataset);
   });
 
   // Fill in any social links placed on a page with data-social="instagram" etc.
