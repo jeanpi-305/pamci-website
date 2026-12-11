@@ -242,7 +242,7 @@
     testigos: { es: "Los Testigos", en: "Los Testigos", cat: "la", pt: [11.38, -63.12], zoom: 12 },
 
     bermuda:  { es: "Bermudas", en: "Bermuda", cat: "at", pt: [32.31, -64.75], zoom: 10 },
-    florida:  { es: "Península de Florida (Estados Unidos)", en: "Florida Peninsula (United States)", cat: "at", pt: [27.8, -81.7], zoom: 6 },
+    florida:  { es: "Península de Florida (Estados Unidos)", en: "Florida Peninsula (United States)", cat: "at", pt: [27.8, -81.7], zoom: 6, main: true },
     keybiscayne:{ es: "Cayo Vizcaíno", en: "Key Biscayne", cat: "at", pt: [25.69, -80.16], zoom: 12, parent: "florida" },
     elliott:  { es: "Elliott Key", en: "Elliott Key", cat: "at", pt: [25.45, -80.20], zoom: 12, parent: "florida" },
     keys:     { es: "Cayos de la Florida", en: "Florida Keys", cat: "at", pt: [24.80, -81.65], zoom: 8 },
