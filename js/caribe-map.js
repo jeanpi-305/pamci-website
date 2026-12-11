@@ -243,9 +243,13 @@
 
     bermuda:  { es: "Bermudas", en: "Bermuda", cat: "at", pt: [32.31, -64.75], zoom: 10 },
     florida:  { es: "Península de Florida (Estados Unidos)", en: "Florida Peninsula (United States)", cat: "at", pt: [27.8, -81.7], zoom: 6 },
-    keys:     { es: "Cayos de la Florida", en: "Florida Keys", cat: "at", pt: [24.75, -81.0], zoom: 8 },
+    keys:     { es: "Cayos de la Florida", en: "Florida Keys", cat: "at", pt: [24.80, -81.65], zoom: 8 },
     keylargo: { es: "Key Largo", en: "Key Largo", cat: "at", pt: [25.10, -80.43], zoom: 11, parent: "keys" },
-    keywest:  { es: "Cayo Hueso", en: "Key West", cat: "at", pt: [24.56, -81.78], zoom: 12, parent: "keys" }
+    islamorada:{ es: "Islamorada", en: "Islamorada", cat: "at", pt: [24.92, -80.63], zoom: 11, parent: "keys" },
+    marathon: { es: "Marathon", en: "Marathon", cat: "at", pt: [24.71, -81.09], zoom: 12, parent: "keys" },
+    bigpine:  { es: "Big Pine Key", en: "Big Pine Key", cat: "at", pt: [24.67, -81.36], zoom: 12, parent: "keys" },
+    keywest:  { es: "Cayo Hueso", en: "Key West", cat: "at", pt: [24.56, -81.78], zoom: 12, parent: "keys" },
+    drytortugas:{ es: "Dry Tortugas", en: "Dry Tortugas", cat: "at", pt: [24.63, -82.87], zoom: 11, parent: "keys" }
   };
 
   CITIES.forEach(([key, name, lat, lng]) => {
