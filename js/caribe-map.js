@@ -45,7 +45,7 @@
     ["nassau", "Nassau", 25.05, -77.35], ["pointeapitre", "Pointe-à-Pitre", 16.24, -61.53],
     ["fortdefrance", "Fort-de-France", 14.61, -61.07], ["kingstown", "Kingstown", 13.16, -61.23],
     ["bridgetown", "Bridgetown", 13.10, -59.62], ["portofspain", { es: "Puerto España", en: "Port of Spain" }, 10.66, -61.51],
-    ["willemstad", "Willemstad", 12.11, -68.93], ["miami", "Miami", 25.76, -80.19],
+    ["willemstad", "Willemstad", 12.11, -68.93], ["miami", "Miami", 25.76, -80.19], ["fortlauderdale", "Fort Lauderdale", 26.12, -80.14],
     // Mexico and Central America (more)
     ["merida", "Mérida", 20.97, -89.62], ["campeche", "Campeche", 19.85, -90.53], ["playadelcarmen", "Playa del Carmen", 20.63, -87.08],
     ["sanpedrosula", "San Pedro Sula", 15.50, -88.03],
@@ -243,6 +243,8 @@
 
     bermuda:  { es: "Bermudas", en: "Bermuda", cat: "at", pt: [32.31, -64.75], zoom: 10 },
     florida:  { es: "Península de Florida (Estados Unidos)", en: "Florida Peninsula (United States)", cat: "at", pt: [27.8, -81.7], zoom: 6 },
+    keybiscayne:{ es: "Cayo Vizcaíno", en: "Key Biscayne", cat: "at", pt: [25.69, -80.16], zoom: 12, parent: "florida" },
+    elliott:  { es: "Elliott Key", en: "Elliott Key", cat: "at", pt: [25.45, -80.20], zoom: 12, parent: "florida" },
     keys:     { es: "Cayos de la Florida", en: "Florida Keys", cat: "at", pt: [24.80, -81.65], zoom: 8 },
     keylargo: { es: "Key Largo", en: "Key Largo", cat: "at", pt: [25.10, -80.43], zoom: 11, parent: "keys" },
     islamorada:{ es: "Islamorada", en: "Islamorada", cat: "at", pt: [24.92, -80.63], zoom: 11, parent: "keys" },
@@ -289,7 +291,7 @@
     "aruba": "aruba", "curaçao": "curacao", "bonaire": "bonaire", "las aves": "aves", "los roques": "roques",
     "la orchila": "orchila", "la tortuga": "tortuga", "la blanquilla": "blanquilla", "los hermanos": "hermanos", "nueva esparta": "nuevaesparta",
     "margarita": "margarita", "coche": "coche", "cubagua": "cubagua", "los testigos": "testigos",
-    "bermuda": "bermuda", "florida": "florida", "florida keys": "keys", "key largo": "keylargo", "key west": "keywest"
+    "bermuda": "bermuda", "florida": "florida", "florida keys": "keys", "key largo": "keylargo", "islamorada": "islamorada", "marathon": "marathon", "big pine key": "bigpine", "key west": "keywest", "dry tortugas": "drytortugas", "key biscayne": "keybiscayne", "elliott key": "elliott"
   };
 
   const box = document.getElementById("caribe-map");
