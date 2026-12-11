@@ -71,7 +71,6 @@
 
   // key: es / en name, category, [lat, lng], zoom used when flying to it; parent = island chain it belongs to
   const PLACES = {
-    mexicoc:  { es: "México", en: "Mexico", cat: "ca", pt: [23.6, -102.5], zoom: 5 },
     mexico:   { es: "Península de Yucatán (México)", en: "Yucatán Peninsula (Mexico)", cat: "ca", pt: [20.5, -89.0], zoom: 6 },
     belize:   { es: "Belice", en: "Belize", cat: "ca", pt: [17.2, -88.6], zoom: 7 },
     guatemala:{ es: "Guatemala", en: "Guatemala", cat: "ca", pt: [15.6, -90.3], zoom: 6 },
@@ -261,7 +260,7 @@
 
   // Names as written on the page (either language) -> place key
   const NAMES = {
-    "méxico": "mexicoc", "yucatán": "mexico", "mexico": "mexico", "belize": "belize", "guatemala": "guatemala", "honduras": "honduras",
+    "yucatán": "mexico", "mexico": "mexico", "belize": "belize", "guatemala": "guatemala", "honduras": "honduras",
     "el salvador": "salvador", "nicaragua": "nicaragua", "costa rica": "costarica", "panamá": "panama",
     "colombia": "colombia", "venezuela": "venezuela", "guyana": "guyana", "suriname": "suriname",
     "guyane française / french guiana": "guyane", "amapá": "amapa",
