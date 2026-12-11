@@ -39,9 +39,9 @@ const COLLABORATORS = [
 // Funding sources. Shown on the home page and at the bottom of every page.
 // To add one, copy a line. `logo` is optional.
 const FUNDERS = [
-  { es: "National Science Foundation, Graduate Research Fellowship Program (NSF-GRFP)", en: "National Science Foundation Graduate Research Fellowship Program (NSF-GRFP)", logo: "images/funders/nsf-grfp.png" },
+  { es: "National Science Foundation Graduate Research Fellowship Program (NSF-GRFP)", en: "National Science Foundation Graduate Research Fellowship Program (NSF-GRFP)", logo: "images/funders/nsf-grfp.png" },
   { es: "Simon Collier Travel Award, Center for Latin American, Caribbean, and Latinx Studies (CLACX), Vanderbilt University", en: "Simon Collier Travel Award, Center for Latin American, Caribbean, and Latinx Studies (CLACX), Vanderbilt University", logo: "images/funders/clacx.png" },
-  { es: "Graduate Summer Development Award, Departamento de Antropología, Vanderbilt University", en: "Graduate Summer Development Award, Department of Anthropology, Vanderbilt University", logo: "images/funders/vanderbilt-anthropology.png" },
+  { es: "Graduate Summer Development Award, Department of Anthropology, Vanderbilt University", en: "Graduate Summer Development Award, Department of Anthropology, Vanderbilt University", logo: "images/funders/vanderbilt-anthropology.png" },
   { es: "Vanderbilt Award for Doctoral Discovery (VADD), College of Arts and Science, Vanderbilt University", en: "Vanderbilt Award for Doctoral Discovery (VADD), College of Arts and Science, Vanderbilt University", logo: "images/funders/vanderbilt-arts-science.png" },
   { es: "Russell G. Hamilton Scholarship, Vanderbilt University", en: "Russell G. Hamilton Scholarship, Vanderbilt University", logo: "images/funders/vanderbilt-arts-science.png" },
   { es: "Tarkington Family Scholarship, Vanderbilt University", en: "Tarkington Family Scholarship, Vanderbilt University", logo: "images/funders/vanderbilt-arts-science.png" },
