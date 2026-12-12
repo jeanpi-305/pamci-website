@@ -433,7 +433,7 @@ details.cv-sec > ul, details.cv-sec > p { margin-top: 0; margin-bottom: 1.1rem; 
 .cv-sec > .cv-sub:first-of-type { margin-top: .2rem; }
 
 /* Poem with portrait (History timeline) */
-.poem-figure { display: flex; gap: 1rem; align-items: flex-start; margin: 1rem 0 0; padding: .9rem; background: var(--sand); border-radius: var(--radius); }
+.poem-figure { display: flex; gap: 1rem; align-items: flex-start; margin: 1.5rem 0 0; padding: 1.2rem; background: var(--white); border: 1px solid var(--sand-dark); border-radius: var(--radius); max-width: 760px; }
 .poem-figure img { width: 110px; height: auto; flex-shrink: 0; border-radius: calc(var(--radius) - 4px); }
 .poem { margin: 0 0 .6rem; font-family: var(--serif); font-style: italic; white-space: pre-wrap; tab-size: 2; line-height: 1.5; }
 .poem-translation { font-style: normal; opacity: .85; }
