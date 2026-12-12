@@ -439,3 +439,8 @@ details.cv-sec > ul, details.cv-sec > p { margin-top: 0; margin-bottom: 1.1rem; 
 .poem-translation { font-style: normal; opacity: .85; }
 .poem-figure figcaption { font-size: .85rem; color: var(--muted, #555); }
 @media (max-width: 520px) { .poem-figure { flex-direction: column; } .poem-figure img { width: 140px; } }
+
+/* Textile band above the footer (fish textile) */
+.site-footer { position: relative; padding-top: calc(2.5rem + 110px); }
+.site-footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 110px; background: url("../images/textil-peces.jpg") center / cover; border-bottom: 4px solid var(--coral); }
+@media (max-width: 600px) { .site-footer { padding-top: calc(2.5rem + 80px); } .site-footer::before { height: 80px; } }
