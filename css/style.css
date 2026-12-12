@@ -431,3 +431,11 @@ details.cv-sec > ul, details.cv-sec > p { margin-top: 0; margin-bottom: 1.1rem; 
 .profile-main .committee .muted { font-size: .85rem; }
 .cv-sub { font-family: var(--serif); color: var(--sea-dark); font-size: 1rem; margin: 1.1rem 0 .35rem; }
 .cv-sec > .cv-sub:first-of-type { margin-top: .2rem; }
+
+/* Poem with portrait (History timeline) */
+.poem-figure { display: flex; gap: 1rem; align-items: flex-start; margin: 1rem 0 0; padding: .9rem; background: var(--sand); border-radius: var(--radius); }
+.poem-figure img { width: 110px; height: auto; flex-shrink: 0; border-radius: calc(var(--radius) - 4px); }
+.poem { margin: 0 0 .6rem; font-family: var(--serif); font-style: italic; white-space: pre-wrap; tab-size: 2; line-height: 1.5; }
+.poem-translation { font-style: normal; opacity: .85; }
+.poem-figure figcaption { font-size: .85rem; color: var(--muted, #555); }
+@media (max-width: 520px) { .poem-figure { flex-direction: column; } .poem-figure img { width: 140px; } }
