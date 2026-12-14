@@ -386,6 +386,7 @@
     florida: { es: "Península de Florida", en: "Florida Peninsula" },
     amapa: { es: "Amapá", en: "Amapá" },
     wildcane: { es: "Wild Cane Cay", en: "Wild Cane Cay" },
+    sabanacam: { es: "Jardines del Rey", en: "Jardines del Rey" },
     tortue: { es: "Isla de la Tortuga", en: "Tortuga Island" },
     kitts: { es: "San Cristóbal", en: "St. Kitts" },
     nevis: { es: "Nieves", en: "Nevis" },
